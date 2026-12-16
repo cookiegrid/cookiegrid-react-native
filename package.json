@@ -1,0 +1,26 @@
+{
+  "name": "@cookiegrid/react-native",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CookieGrid consent screen for React Native apps: shows the screen you design in CookieGrid, stores the choice and the IAB TCF keys, and tells the app which tracking libraries may start.",
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "react-native": "src/index.tsx",
+  "files": ["src", "ios", "android", "cookiegrid-react-native.podspec", "README.md", "LICENSE"],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.72",
+    "react-native-webview": ">=13"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "react": "^19.2.0",
+    "react-native": "^0.89.0",
+    "react-native-webview": "^14.0.1",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT"
+}

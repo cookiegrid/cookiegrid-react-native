@@ -1,0 +1,12 @@
+apply plugin: "com.android.library"
+apply plugin: "org.jetbrains.kotlin.android"
+
+android {
+  namespace "com.cookiegrid.reactnative"
+  compileSdk 35
+  defaultConfig { minSdk 23 }
+}
+
+dependencies {
+  implementation "com.facebook.react:react-android"
+}
