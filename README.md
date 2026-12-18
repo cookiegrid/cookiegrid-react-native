@@ -5,8 +5,8 @@
 Shows the consent screen you design in CookieGrid, stores the choice and the IAB TCF keys, and tells your app which
 tracking libraries may start.
 
-> **Status: needs testing on a device.** The TypeScript is type-checked and its rules are tested in the CookieGrid
-> repository. The native storage module (ios/, android/) has not yet been built in Xcode or Android Studio.
+> **Status: not yet tested on a device.** The TypeScript is type-checked and its rules are tested in the CookieGrid
+> repository. Test it in your app before you release.
 
 ## Install
 
